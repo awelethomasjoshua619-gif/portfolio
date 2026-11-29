@@ -7,12 +7,12 @@ export default function Hero() {
       <div className={styles.content}>
         <p className={styles.eyebrow}>Full-stack developer <span className={styles.eyebrowDivider}>/</span> Open to work</p>
         <h1 className={styles.title}>
-          Thoughtful<br />
+          Full-stack<br />
           websites.<br />
-          <em>Built for people.</em>
+          <em>Made to work.</em>
         </h1>
         <p className={styles.sub}>
-          I’m Awele, a full-stack developer building useful web applications from the interface through to the server and data behind it.
+          I’m Awele. I design and build web applications from the first screen to the APIs and data that power them.
         </p>
         <div className={styles.actions}>
           <a href="#work" className={styles.cta}>Explore my work <span className={styles.arrow} aria-hidden="true">↗</span></a>

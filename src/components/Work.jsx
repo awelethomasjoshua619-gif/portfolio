@@ -11,7 +11,10 @@ export default function Work() {
             The work,<br /><em>in context.</em>
           </h2>
         </div>
-        <p className={styles.intro}>Live previews, the tools behind them, and a few of the real problems I solved along the way.</p>
+        <div className={styles.headerAside}>
+          <p className={styles.intro}>Five live projects, the stack behind each one, and the challenges I worked through while building them.</p>
+          <a className={styles.headerLink} href="#project-planner">Have a project in mind? <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
 
       <div className={styles.list}>

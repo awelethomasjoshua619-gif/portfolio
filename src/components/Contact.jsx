@@ -17,7 +17,7 @@ export default function Contact() {
           <p className={styles.body}>
             Have something in mind? Use the quick project starter and choose the options that fit. Your answers will be ready in one WhatsApp message, so we can take it from there.
           </p>
-          <a className={styles.startLink} href="#project-planner">Start with a few quick choices <span aria-hidden="true">↓</span></a>
+          <a className={styles.startLink} href="#project-planner">Tell me what you need <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <div className={styles.plannerWrap}>

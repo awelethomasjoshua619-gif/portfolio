@@ -21,29 +21,15 @@ const COMPLETED_CERTIFICATES = [
     document: '/certificates/ibm-introduction-to-artificial-intelligence.pdf',
     verification: 'https://coursera.org/verify/TNA3WN6IECOF',
   },
-]
-
-const UPCOMING_CERTIFICATES = [
   {
-    title: 'Foundations of AI and Machine Learning',
-    issuer: 'Microsoft',
-    field: 'AI & Machine Learning',
-    progress: 12,
-    platform: 'Coursera',
-  },
-  {
-    title: 'Generative AI: Introduction and Applications',
-    issuer: 'IBM',
-    field: 'Generative AI',
-    progress: 42,
-    platform: 'Coursera',
-  },
-  {
-    title: 'Basic Robotic Behaviors and Odometry',
-    issuer: 'University of Colorado Boulder',
-    field: 'Robotics & Odometry',
-    progress: 24,
-    platform: 'Coursera',
+    id: 'google-foundations-of-project-management',
+    title: 'Foundations of Project Management',
+    issuer: 'Google · Coursera',
+    date: 'Nov 29, 2026',
+    credentialId: 'YTMHQN279BB4',
+    image: '/certificates/google-foundations-of-project-management.jpg',
+    document: '/certificates/google-foundations-of-project-management.pdf',
+    verification: 'https://coursera.org/verify/YTMHQN279BB4',
   },
 ]
 
@@ -56,12 +42,12 @@ export default function Certificate() {
         <div className={styles.headerText}>
           <h2 className={styles.headline}>Learning,<br /><em>put to work.</em></h2>
           <p className={styles.intro}>
-            Verified credentials and active specializations advancing my engineering expertise.
+            Verified credentials supporting my work across software and product development.
           </p>
         </div>
       </div>
 
-      {/* ─── Completed Certificates (Compact Grid to accommodate others) ─── */}
+      {/* ─── Completed certificates ─── */}
       <div className={styles.completedSection}>
         <div className={styles.sectionSubhead}>
           <span className={styles.statusPillVerified}>Verified</span>
@@ -111,58 +97,6 @@ export default function Certificate() {
         </div>
       </div>
 
-      {/* ─── In-Progress & Upcoming Certificates ─── */}
-      <div className={styles.upcomingSection}>
-        <div className={styles.upcomingHeader}>
-          <div className={styles.upcomingTitleWrap}>
-            <div className={styles.upcomingBadge}>
-              <span className={styles.upcomingBadgeDot} />
-              In Progress
-            </div>
-            <h3 className={styles.upcomingTitle}>Upcoming Certificates</h3>
-            <p className={styles.upcomingSubtitle}>
-              Certifications currently in progress that will soon be added to my verified list:
-            </p>
-          </div>
-          <span className={styles.upcomingCounter}>
-            {UPCOMING_CERTIFICATES.length} Courses in Progress
-          </span>
-        </div>
-
-        <div className={styles.upcomingGrid}>
-          {UPCOMING_CERTIFICATES.map((cert) => (
-            <div key={cert.title} className={styles.upcomingCard}>
-              <div>
-                <div className={styles.cardTop}>
-                  <span className={styles.issuerTag}>{cert.issuer}</span>
-                  <span className={styles.platformTag}>{cert.platform}</span>
-                </div>
-                <h5>{cert.title}</h5>
-                <span className={styles.fieldTag}>{cert.field}</span>
-              </div>
-
-              <div className={styles.progressContainer}>
-                <div className={styles.progressInfo}>
-                  <span className={styles.progressStatus}>In Progress</span>
-                  <span className={styles.progressPercent}>{cert.progress}%</span>
-                </div>
-                <div
-                  className={styles.progressBar}
-                  role="progressbar"
-                  aria-valuenow={cert.progress}
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                >
-                  <div
-                    className={styles.progressFill}
-                    style={{ width: `${cert.progress}%` }}
-                  />
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
     </section>
   )
 }

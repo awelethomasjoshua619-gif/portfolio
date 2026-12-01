@@ -4,7 +4,6 @@ import TechRibbon from './components/TechRibbon'
 import About   from './components/About'
 import Services from './components/Services'
 import Work    from './components/Work'
-import CaseStudy from './components/CaseStudy'
 import Certificate from './components/Certificate'
 import Contact from './components/Contact'
 import Footer  from './components/Footer'
@@ -25,7 +24,6 @@ export default function App() {
         <About />
         <Services />
         <Work />
-        <CaseStudy />
         <Certificate />
         <div className="divider" />
         <Contact />

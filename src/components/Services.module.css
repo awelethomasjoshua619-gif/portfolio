@@ -1,0 +1,24 @@
+.section { padding-top: 2rem; }
+.headingRow { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2rem; }
+.heading { max-width: 24ch; font: 400 clamp(2.4rem, 4.5vw, 4rem)/1 var(--serif); letter-spacing: -0.04em; }
+.grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid rgba(255, 255, 255, 0.14); border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+.card { grid-column: span 2; min-height: 8.5rem; padding: 1.3rem 1.4rem 1.5rem 0; }
+.card + .card { padding-left: 1.4rem; border-left: 1px solid rgba(255, 255, 255, 0.14); }
+.card:nth-child(4) { grid-column: 2 / span 2; border-left: 0; padding-left: 0; }
+.card:nth-child(5) { grid-column: 4 / span 2; }
+.number { color: var(--accent); font-size: 0.65rem; font-weight: 700; letter-spacing: 0.12em; }
+.card summary { display: grid; grid-template-columns: 2.2rem 1fr auto; align-items: start; gap: 0.75rem; cursor: pointer; list-style: none; }
+.card summary::-webkit-details-marker { display: none; }
+.title { font-size: 1rem; font-weight: 500; line-height: 1.35; }
+.toggle { color: var(--accent); transition: transform 200ms ease; }
+.card[open] .toggle { transform: rotate(45deg); }
+.card p { max-width: 34ch; margin: 0.8rem 1.4rem 0 2.95rem; color: var(--muted); font-size: 0.78rem; line-height: 1.7; animation: reveal 220ms ease-out; }
+@keyframes reveal { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 700px) {
+  .section { padding-top: 0; }
+  .headingRow { display: grid; gap: 1rem; margin-bottom: 1.5rem; }
+  .grid { grid-template-columns: 1fr; }
+  .card, .card:nth-child(4), .card:nth-child(5) { grid-column: auto; min-height: 0; padding: 1.1rem 0 1.2rem; }
+  .card + .card { padding-left: 0; border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.14); }
+  .card p { margin-left: 2.95rem; }
+}

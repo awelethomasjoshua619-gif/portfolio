@@ -3,7 +3,7 @@ import avatar from '../avatar.jpg'
 
 export default function Hero() {
   return (
-    <section className={styles.hero}>
+    <section id="home" className={styles.hero}>
       <div className={styles.content}>
         <p className={styles.eyebrow}>Full-stack developer <span className={styles.eyebrowDivider}>/</span> Open to work</p>
         <h1 className={styles.title}>

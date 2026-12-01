@@ -1,7 +1,24 @@
 import { PROJECTS } from '../data'
 import styles from './Work.module.css'
+import { useEffect, useRef } from 'react'
 
 export default function Work() {
+  const listRef = useRef(null)
+
+  useEffect(() => {
+    const cards = listRef.current?.querySelectorAll(`.${styles.item}`) ?? []
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add(styles.visible)
+          observer.unobserve(entry.target)
+        }
+      })
+    }, { threshold: 0.12 })
+    cards.forEach((card) => observer.observe(card))
+    return () => observer.disconnect()
+  }, [])
+
   return (
     <section id="work" className="section">
       <div className={styles.header}>
@@ -17,7 +34,7 @@ export default function Work() {
         </div>
       </div>
 
-      <div className={styles.list}>
+      <div className={styles.list} ref={listRef}>
         {PROJECTS.map((project) => (
           <article key={project.num} className={styles.item}>
             <a
@@ -55,6 +72,9 @@ export default function Work() {
 
               <p className={styles.desc}>{project.desc}</p>
 
+              <details className={styles.details}>
+                <summary>Technical breakdown <span aria-hidden="true">+</span></summary>
+                <div className={styles.detailContent}>
               <div className={styles.workBlock}>
                 <p className={styles.metaLabel}>What I built</p>
                 <ul className={styles.workList}>
@@ -78,6 +98,8 @@ export default function Work() {
                 <p className={styles.metaLabel}>A challenge I worked through</p>
                 <p>{project.challenge}</p>
               </div>
+                </div>
+              </details>
 
               <a className={styles.visitLink} href={project.href} target="_blank" rel="noopener noreferrer">
                 Visit project <span aria-hidden="true">↗</span>

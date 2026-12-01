@@ -2,8 +2,8 @@
   position: relative;
   overflow: hidden;
   padding: clamp(1.5rem, 5vw, 4rem);
-  color: var(--paper);
-  background: var(--ink);
+  color: var(--ink);
+  background: #191919;
   border-radius: 2px;
   isolation: isolate;
 }
@@ -81,7 +81,7 @@
 
 .primaryButton {
   background: var(--accent);
-  color: #fff;
+  color: #101010;
   font-size: 0.82rem;
   font-weight: 600;
 }

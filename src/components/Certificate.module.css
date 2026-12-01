@@ -94,7 +94,7 @@
   justify-content: center;
   overflow: hidden;
   margin: 0.85rem;
-  background: #fff;
+  background: #202020;
   border: 1px solid rgba(17, 17, 17, 0.08);
   line-height: 0;
 }
@@ -116,7 +116,7 @@
   right: 0.4rem;
   bottom: 0.4rem;
   padding: 0.35rem 0.55rem;
-  background: rgba(247, 248, 248, 0.96);
+  background: rgba(25, 25, 25, 0.96);
   backdrop-filter: blur(4px);
   color: var(--ink);
   font-size: 0.6rem;
@@ -189,8 +189,8 @@
   width: fit-content;
   min-height: 2.1rem;
   padding: 0 0.85rem;
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--paper-mid);
+  color: var(--ink);
   font-size: 0.64rem;
   font-weight: 600;
   letter-spacing: 0.08em;

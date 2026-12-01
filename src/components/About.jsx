@@ -1,5 +1,3 @@
-import { SKILLS } from '../data'
-import TechIcon from './TechIcons'
 import styles from './About.module.css'
 
 export default function About() {
@@ -23,14 +21,6 @@ export default function About() {
           <p className={styles.body}>
             My projects span online stores, nonprofit platforms, restaurant websites, and useful everyday tools. I aim to make every experience feel straightforward for the people using it and maintainable for the people behind it.
           </p>
-          <div className={styles.skillsGrid}>
-            {SKILLS.map((s) => (
-              <div key={s.name} className={styles.skillCard}>
-                <TechIcon name={s.icon} className={styles.skillIcon} aria-hidden="true" />
-                <span>{s.name}</span>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>

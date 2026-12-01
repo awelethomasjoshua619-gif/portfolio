@@ -1,8 +1,10 @@
 import Nav     from './components/Nav'
 import Hero    from './components/Hero'
+import TechRibbon from './components/TechRibbon'
 import About   from './components/About'
-import Stats   from './components/Stats'
+import Services from './components/Services'
 import Work    from './components/Work'
+import CaseStudy from './components/CaseStudy'
 import Certificate from './components/Certificate'
 import Contact from './components/Contact'
 import Footer  from './components/Footer'
@@ -16,14 +18,18 @@ export default function App() {
   return (
     <>
       <Nav />
-      <Hero />
-      <div className="divider" />
-      <About />
-      <Stats />
-      <Work />
-      <Certificate />
-      <div className="divider" />
-      <Contact />
+      <main>
+        <Hero />
+        <TechRibbon />
+        <div className="divider" />
+        <About />
+        <Services />
+        <Work />
+        <CaseStudy />
+        <Certificate />
+        <div className="divider" />
+        <Contact />
+      </main>
       <Footer />
     </>
   )

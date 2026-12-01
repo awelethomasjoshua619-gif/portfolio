@@ -8,7 +8,7 @@
   min-height: min(900px, 100svh);
   padding: 7.5rem 6.5rem 2rem;
   overflow: hidden;
-  max-width: 1500px;
+  max-width: 1152px;
   margin: 0 auto;
 }
 
@@ -41,7 +41,7 @@
   color: var(--ink);
   font-family: var(--serif);
   font-size: clamp(3.7rem, 6.8vw, 7rem);
-  font-weight: 400;
+  font-weight: 750;
   letter-spacing: -0.055em;
   line-height: 0.98;
 }
@@ -76,8 +76,8 @@
   gap: 1.5rem;
   min-height: 3.4rem;
   padding: 0.9rem 1.2rem;
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--paper-mid);
+  color: var(--ink);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -118,6 +118,7 @@
   overflow: hidden;
   width: 100%;
   aspect-ratio: 0.79;
+  border-radius: 18px;
   background: var(--paper-mid);
 }
 
@@ -140,7 +141,7 @@
   justify-content: space-between;
   align-items: center;
   padding-top: 1.2rem;
-  border-top: 1px solid rgba(17, 17, 17, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   color: var(--muted);
   font-size: 0.67rem;
   letter-spacing: 0.12em;

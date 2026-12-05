@@ -34,6 +34,16 @@ export function TSIcon({ size = 28, ...props }) {
   )
 }
 
+export function CSharpIcon({ size = 28, ...props }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} {...props}>
+      <title>C#</title>
+      <rect x="1" y="1" width="22" height="22" rx="5" fill="#68217A" />
+      <text x="12" y="16" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="10" fontWeight="700" fill="#FFFFFF">C#</text>
+    </svg>
+  )
+}
+
 export function HTMLIcon({ size = 28, ...props }) {
   return (
     <svg viewBox="0 0 24 24" width={size} height={size} {...props}>
@@ -272,6 +282,7 @@ const icons = {
   react: ReactIcon,
   javascript: JSIcon,
   typescript: TSIcon,
+  csharp: CSharpIcon,
   html5: HTMLIcon,
   css3: CSSIcon,
   tailwindcss: TailwindIcon,

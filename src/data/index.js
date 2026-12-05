@@ -77,6 +77,7 @@ export const SKILLS = [
   { name: 'React', icon: 'react' },
   { name: 'JavaScript', icon: 'javascript' },
   { name: 'TypeScript', icon: 'typescript' },
+  { name: 'C#', icon: 'csharp' },
   { name: 'Python', icon: 'python' },
   { name: 'Django', icon: 'django' },
   { name: 'Flask', icon: 'flask' },

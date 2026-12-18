@@ -2,6 +2,16 @@ import styles from './Certificate.module.css'
 
 const COMPLETED_CERTIFICATES = [
   {
+    id: 'ibm-foundations-of-it-systems-administration',
+    title: 'Foundations of IT Systems Administration',
+    issuer: 'IBM · Coursera',
+    date: 'Dec 18, 2026',
+    credentialId: 'QQ8UF3HAMGJH',
+    image: '/certificates/ibm-foundations-of-it-systems-administration.jpg',
+    document: '/certificates/ibm-foundations-of-it-systems-administration.pdf',
+    verification: 'https://coursera.org/verify/QQ8UF3HAMGJH',
+  },
+  {
     id: 'meta-front-end',
     title: 'Introduction to Front-End Development',
     issuer: 'Meta · Coursera',

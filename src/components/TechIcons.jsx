@@ -14,6 +14,17 @@ export function ReactIcon({ size = 28, ...props }) {
   )
 }
 
+export function AngularIcon({ size = 28, ...props }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} {...props}>
+      <title>Angular</title>
+      <path d="M12 1 22 4.6 20.4 17.8 12 23 3.6 17.8 2 4.6Z" fill="#DD0031" />
+      <path d="M12 1 22 4.6 20.4 17.8 12 23Z" fill="#C3002F" />
+      <path d="M12 4.5 5.8 18h2.6l1.3-3.2h4.6l1.3 3.2h2.6L12 4.5Zm0 5 1.5 3.6h-3Z" fill="#fff" />
+    </svg>
+  )
+}
+
 export function JSIcon({ size = 28, ...props }) {
   return (
     <svg viewBox="0 0 24 24" width={size} height={size} {...props}>
@@ -280,6 +291,7 @@ export function FlaskIcon({ size = 28, ...props }) {
 
 const icons = {
   react: ReactIcon,
+  angular: AngularIcon,
   javascript: JSIcon,
   typescript: TSIcon,
   csharp: CSharpIcon,

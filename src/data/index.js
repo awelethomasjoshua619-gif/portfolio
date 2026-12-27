@@ -75,6 +75,7 @@ export const PROJECTS = [
 
 export const SKILLS = [
   { name: 'React', icon: 'react' },
+  { name: 'Angular', icon: 'angular' },
   { name: 'JavaScript', icon: 'javascript' },
   { name: 'TypeScript', icon: 'typescript' },
   { name: 'C#', icon: 'csharp' },
